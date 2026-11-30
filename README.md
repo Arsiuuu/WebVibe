@@ -5,7 +5,6 @@
 <br>
 
 <div align="center">
-    <a href="https://huggingface.co/datasets/Eurayka/WebVibe">🤗 <b>Dataset</b></a> •
     <a href="#highlights">✨ <b>Highlights</b></a> •
     <a href="#getting-started">🚀 <b>Getting Started</b></a> •
     <a href="#citation">📖 <b>Citation</b></a> •
@@ -28,7 +27,7 @@
 <h2 id="highlights">✨ Highlights</h2>
 
 - **Reverse synthesis (`Y → X`) with browser replay.** Instead of fixing specifications before code execution, **WebVibe** compiles planned routes and stateful widgets into executable contracts, verifies non-trivial DOM and visual state changes in headless Chromium, and derives `(Text, Visual, Asset)` strictly from replay-confirmed states.
-- **🤗 [WebVibe-32K & WebVibeBench](https://huggingface.co/datasets/Eurayka/WebVibe).** We release **31,542** verified multi-page interactive websites across 92 domains with anonymized visual asset contact sheets for SFT, **2,000** RL prompts, and **WebVibeBench**, a disjoint **200-site** held-out benchmark across 87 domains.
+- **[WebVibe-32K & WebVibeBench].** We release **31,542** verified multi-page interactive websites across 92 domains with anonymized visual asset contact sheets for SFT, **2,000** RL prompts, and **WebVibeBench**, a disjoint **200-site** held-out benchmark across 87 domains.
 - **Interactive-SDPO.** Pairing gated browser-replay GRPO with a weight-sharing self-teacher conditioned on the replay interaction trace and a `2×2` before/after state-transition montage turns failed actions into dense token-level reverse-KL supervision at **zero inference-time overhead**.
 - **Strong one-shot interactive generation.** **InteractiveCoder-9B** nearly **3×** its base functional score on **Vision2Web L2** (`20.2` → **`55.2`** FS, **`48.2`** Avg) and reaches **`77.38`** (**`72.89`** for 4B) on **WebVibeBench**, outperforming frontier one-shot baselines by **+23** points.
 - **Single-pass efficiency.** Grounding local photos, icons, and fonts directly from rendered contact sheets in one pass (~61K tokens), **InteractiveCoder-9B** matches the 1T-parameter Kimi-K2.5 coding agent on Vision2Web L2 with **111× fewer parameters** and **78× fewer tokens**.
@@ -37,21 +36,22 @@
 
 <h2 id="getting-started">🚀 Getting Started</h2>
 
-- [x] **Dataset (`WebVibe-32K`, `RL`, `WebVibeBench`)**: [Eurayka/WebVibe](https://huggingface.co/datasets/Eurayka/WebVibe)
+- [ ] **Dataset (`WebVibe-32K`, `RL`, `WebVibeBench`)**: Coming soon.
 - [ ] **Training & Evaluation Code**: Coming soon.
 - [ ] **Model Checkpoints**: Coming soon.
-
-```bash
-# Download and unpack shards from https://huggingface.co/datasets/Eurayka/WebVibe
-cd WebVibe-32K
-for shard in shards/sites-*.tar; do tar -xf "$shard"; done
-```
 
 ---
 
 <h2 id="citation">📖 Citation</h2>
 
-Coming soon.
+```
+@article{jiang2026webvibe,
+  title={WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation},
+  author={Jiang, Tianxiang and Xia, Sheng and Long, Yilin and Tian, Kanghui and Wu, Linquan and Zhang, Yongheng and Liu, Daixian and Yin, Di and Wang, Yi and Qiao, Yu and others},
+  journal={arXiv preprint arXiv:2611.34292},
+  year={2026}
+}
+```
 
 ---
 
