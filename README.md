@@ -1,5 +1,5 @@
 <h1 align="center">
-🌐 WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation <a href="https://www.alphaxiv.org/abs/2611.34292" target="_blank">Chat here</a>
+🌐 WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation <a href="https://www.alphaxiv.org/abs/2611.34292" target="_blank">Chat</a>
 </h1>
 
 <br>
