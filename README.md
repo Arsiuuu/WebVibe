@@ -35,7 +35,7 @@
 
 ---
 
-<h2 id="getting-started">🚀 Getting Started</h2>
+<h2 id="getting-started">🚀 Getting Started (awaiting internal open-source clearance...)</h2>
 
 - [ ] **Dataset (`WebVibe-32K`, `RL`, `WebVibeBench`)**: Coming soon.
 - [ ] **Training & Evaluation Code**: Coming soon.
