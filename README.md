@@ -1,3 +1,5 @@
+> **📢 Repository Moved**: This repository has moved to **[https://github.com/Tencent/WebVibe](https://github.com/Tencent/WebVibe)**.
+> 
 <h1 align="center">
 🌐 WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation <a href="https://www.alphaxiv.org/abs/2611.34292" target="_blank">Chat</a>
 </h1>
