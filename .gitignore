@@ -1,0 +1,17 @@
+**/__pycache__/
+**/*.py[cod]
+**/.env
+**/.env.*
+**/env.local.sh
+*.log
+
+SFT/data/
+SFT/outputs/
+SFT/checkpoints/
+RL/work/
+RL/swanlab_log/
+RL/wandb/
+Eval/**/datasets/
+Eval/**/results/
+Eval/**/runs/
+webvibebench-runs/
